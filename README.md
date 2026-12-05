@@ -23,7 +23,7 @@ Lệnh này tạo bản Preview. Khi đã kiểm tra bài nghe và thư viện P
 
 Nếu dùng Git, đưa mã nguồn app lên repo của bạn, chọn **Add New → Project** trong Vercel rồi import repo đó. Chọn thư mục chứa `vercel.json` làm **Root Directory** và bấm **Deploy**. Repo Deutsch Karten là nguồn từ vựng tham khảo.
 
-Dự án dùng preset Next.js và Node.js 24.x. Build cài đúng phiên bản trong lockfile rồi tạo các tệp PDF/OCR trước khi biên dịch. Có thể giữ mặc định cho **Output Directory** và để trống **Environment Variables**. Âm thanh, từ điển và công cụ đọc PDF được phục vụ cùng tên miền của app. Tiến độ và tài liệu cá nhân được lưu theo trình duyệt và tên miền, nên bản Preview và Production có dữ liệu học riêng.
+Dự án dùng preset Next.js và Node.js 24.x. Build cài đúng phiên bản trong lockfile rồi tạo các tệp PDF/OCR trước khi biên dịch. Có thể giữ mặc định cho **Output Directory**. Để bật đăng nhập Google, thêm các biến môi trường theo hướng dẫn bên dưới. Âm thanh, từ điển và công cụ đọc PDF được phục vụ cùng tên miền của app. Tiến độ và tài liệu cá nhân được lưu theo trình duyệt và tên miền, nên bản Preview và Production có dữ liệu học riêng.
 
 ## Chạy trên máy
 
@@ -37,6 +37,19 @@ pnpm dev --hostname 127.0.0.1 --port 3210
 Mở [Deutsch A1](http://127.0.0.1:3210/). Dùng cùng địa chỉ và cùng hồ sơ trình duyệt để tiếp tục học. Tiến độ M01 và nháp nằm trong localStorage. Flashcard và thư viện dùng IndexedDB trên thiết bị. Xóa dữ liệu trang web trong trình duyệt sẽ làm mất dữ liệu đã lưu.
 
 Chạy `pnpm build` để kiểm tra bản phát hành. Sau đó có thể dùng `pnpm start --hostname 127.0.0.1 --port 3210` khi máy chủ phát triển đã dừng.
+
+## Bật đăng nhập Google
+
+1. Trong [Google Auth Platform](https://console.cloud.google.com/auth/overview), thiết lập thông tin ứng dụng rồi vào **Clients** để tạo OAuth client loại **Web application**. Nếu ứng dụng đang ở chế độ **Testing**, thêm tài khoản dùng thử trong **Audience**.
+2. Đăng ký URL tương ứng trong **Authorized redirect URIs**. Dùng OAuth client riêng cho bản triển khai chính thức.
+
+   - Máy cá nhân: `http://127.0.0.1:3210/api/auth/callback/google`
+   - Vercel: `https://<ten-mien-cua-app>/api/auth/callback/google` với tên miền thực tế của bản triển khai.
+
+3. Trên máy cá nhân, sao chép [`.env.example`](.env.example) thành `.env.local`. Điền Client ID và Client Secret vào `AUTH_GOOGLE_ID` và `AUTH_GOOGLE_SECRET`. Tạo một giá trị riêng cho `AUTH_SECRET` bằng `node -e "console.log(require('node:crypto').randomBytes(32).toString('base64'))"`, rồi khởi động lại app. Nếu đổi địa chỉ hoặc cổng, cập nhật cả `AUTH_URL` và URL chuyển hướng đã đăng ký.
+4. Trên Vercel, thêm `AUTH_GOOGLE_ID`, `AUTH_GOOGLE_SECRET` và `AUTH_SECRET` trong **Settings → Environment Variables** cho môi trường tương ứng, rồi triển khai lại. Auth.js tự nhận URL trên Vercel. [Hướng dẫn cấu hình Google cho Auth.js](https://authjs.dev/getting-started/providers/google)
+
+App mở ở chế độ khách khi chưa có cấu hình đăng nhập. Khi đã bật, bạn có thể xem tài khoản Google và đăng xuất từ thanh điều hướng. Tiến độ và tài liệu vẫn lưu trong từng trình duyệt, kể cả khi bạn đổi tài khoản hoặc đăng xuất.
 
 ## Nạp tài liệu
 

@@ -1,0 +1,29 @@
+{
+  "title": "Đồ dùng trong nhà",
+  "cards": [
+    {
+      "de": "Buch",
+      "vi": "quyển sách",
+      "article": "das",
+      "plural": "Bücher",
+      "example": "Das Buch ist neu.",
+      "translation": "Quyển sách còn mới."
+    },
+    {
+      "de": "Tisch",
+      "vi": "cái bàn",
+      "article": "der",
+      "plural": "Tische",
+      "example": "Der Tisch ist groß.",
+      "translation": "Cái bàn lớn."
+    },
+    {
+      "de": "Lampe",
+      "vi": "đèn",
+      "article": "die",
+      "plural": "Lampen",
+      "example": "Die Lampe ist an.",
+      "translation": "Đèn đang bật."
+    }
+  ]
+}

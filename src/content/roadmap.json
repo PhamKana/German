@@ -1,0 +1,98 @@
+[
+  {
+    "id": "M01",
+    "title": "Ngày đầu đến lớp",
+    "entry": "Bắt đầu từ số 0",
+    "steps": "Chào và nghe tên → đọc thẻ, viết lời giới thiệu → hỏi lại và làm quen",
+    "language": "Ich heiße…, Ich komme aus…, Wie heißen Sie?, Wie heißt du? · ich/du/Sie · ei trong heiße",
+    "goal": "nghe đúng tên và nơi đến, viết lời giới thiệu và trao đổi với một người mới"
+  },
+  {
+    "id": "M02",
+    "title": "Đăng ký thư viện",
+    "entry": "M01 tên và xưng hô",
+    "steps": "Đánh vần → số và địa chỉ → đọc và điền phiếu",
+    "language": "Wie schreibt man das?, die Straße, die Postleitzahl · câu hỏi với wie/wo · phân biệt e/i khi đánh vần",
+    "goal": "điền đúng tên, phố, mã bưu chính và sửa một chữ cái nhân viên nghe nhầm"
+  },
+  {
+    "id": "M03",
+    "title": "Mua đồ ăn",
+    "entry": "M02 số",
+    "steps": "Đọc nhãn → gọi món → nghe giá và trả tiền",
+    "language": "ein Brot, einen Kaffee, Was kostet das? · mẫu möchten + Akkusativ · phân biệt zehn/sechzehn",
+    "goal": "đặt đúng hai món, số lượng và xác nhận đúng tổng tiền"
+  },
+  {
+    "id": "M04",
+    "title": "Một ngày của tôi",
+    "entry": "M02 số và M01 giới thiệu",
+    "steps": "Giờ → việc trong ngày → kể lịch của mình",
+    "language": "um acht, Ich stehe um sieben auf. · động từ tách, động từ chia đứng vị trí hai · trọng âm aufstehen",
+    "goal": "kể ba hoạt động kèm giờ, trả lời khi người nghe hỏi lại một mốc"
+  },
+  {
+    "id": "M05",
+    "title": "Tìm đường",
+    "entry": "M03 hỏi mua, M04 giờ",
+    "steps": "Biển chỉ dẫn → hỏi đường → nghe hướng dẫn",
+    "language": "geradeaus, links, am Bahnhof · Wo ist…?, cụm địa điểm với am · nghe cụm phụ âm trong rechts",
+    "goal": "chọn đúng điểm đến trên bản đồ sau hai chỉ dẫn, hỏi lại một đoạn chưa rõ"
+  },
+  {
+    "id": "M06",
+    "title": "Hẹn gặp ở thư viện · mốc A1",
+    "entry": "M02–M05",
+    "steps": "Đọc giờ mở cửa → nghe lời hẹn → xác nhận → nhiệm vụ tổng hợp A1",
+    "language": "Passt dir Freitag?, Bis dann! · am + ngày, um + giờ · nghe phân biệt vierzehn/vierzig",
+    "goal": "hoàn thành năm minh chứng A1 ở bảng trên trong tình huống gặp bạn mới"
+  },
+  {
+    "id": "M07",
+    "title": "Hẹn thợ đến nhà",
+    "entry": "M06 lịch hẹn",
+    "steps": "Đồ trong nhà → mô tả hỏng hóc → đọc lịch trống → hẹn thợ",
+    "language": "Die Heizung ist kaputt., Können Sie vorbeikommen? · động từ tình thái + nguyên mẫu · ngắt cụm khi đọc địa chỉ",
+    "goal": "báo đúng vật hỏng, địa chỉ và thống nhất khung giờ với thợ"
+  },
+  {
+    "id": "M08",
+    "title": "Đặt lịch tại phòng khám",
+    "entry": "M06 giờ, M07 cuộc gọi",
+    "steps": "Nói lý do gọi → nghe hai lịch → đổi lịch → nhắn xác nhận",
+    "language": "Ich brauche einen Termin., seit gestern · seit + Dativ theo cụm · trọng âm Termin",
+    "goal": "nêu lý do ngắn, loại một lịch không phù hợp, nhắc lại đúng ngày và giờ đã chọn"
+  },
+  {
+    "id": "M09",
+    "title": "Chọn chuyến tàu",
+    "entry": "M05 chỉ đường, M06 hẹn",
+    "steps": "Đọc bảng tàu → so sánh → nghe đổi sân ga → nhắn bạn",
+    "language": "umsteigen, Gleis, später als · so sánh hơn · phân biệt số nghe gần giống",
+    "goal": "chọn chuyến phù hợp hai điều kiện rồi báo đúng sân ga mới và giờ đến"
+  },
+  {
+    "id": "M10",
+    "title": "Kể lại cuối tuần",
+    "entry": "M04 thói quen, M09 di chuyển",
+    "steps": "Đọc tin nhắn → kể việc đã xảy ra → hỏi tiếp → viết hồi âm",
+    "language": "zuerst, danach, Ich bin gefahren., Ich habe gekocht. · Perfekt với sein/haben · trọng âm gefahren",
+    "goal": "kể ba việc có trình tự, hỏi bạn một câu có liên quan và viết câu trả lời"
+  },
+  {
+    "id": "M11",
+    "title": "Đổi ca làm",
+    "entry": "M07 đề nghị, M10 kể việc",
+    "steps": "Đọc lịch → nêu lý do → thương lượng → viết xác nhận",
+    "language": "Könntest du…?, weil ich einen Termin habe · động từ cuối mệnh đề weil · nhịp ngắt giữa hai mệnh đề",
+    "goal": "đề nghị đổi ca, giải thích lý do, xử lý một lời từ chối và chốt ca mới"
+  },
+  {
+    "id": "M12",
+    "title": "Tổ chức chuyến đi · mốc A2",
+    "entry": "M08–M11",
+    "steps": "So hai phương án → nghe thay đổi → kể sự cố → bàn phương án → gửi tin chốt",
+    "language": "Wie wäre es mit…?, Wir treffen uns… · tái dùng so sánh, Perfekt, weil · nhấn giờ hoặc nơi vừa đổi",
+    "goal": "hoàn thành năm minh chứng A2 ở bảng trên với cùng một chuyến đi"
+  }
+]

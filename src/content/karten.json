@@ -1,0 +1,156 @@
+[
+  {
+    "id": "a1-kommen",
+    "level": "A1",
+    "de": "kommen",
+    "vi": "đến",
+    "article": ""
+  },
+  {
+    "id": "a1-heissen",
+    "level": "A1",
+    "de": "heißen",
+    "vi": "tên là",
+    "article": ""
+  },
+  {
+    "id": "a1-fragen",
+    "level": "A1",
+    "de": "fragen",
+    "vi": "hỏi",
+    "article": ""
+  },
+  {
+    "id": "a1-sprechen",
+    "level": "A1",
+    "de": "sprechen",
+    "vi": "nói",
+    "article": ""
+  },
+  {
+    "id": "a1-name",
+    "level": "A1",
+    "de": "Name",
+    "vi": "tên",
+    "article": "der"
+  },
+  {
+    "id": "a1-lernen",
+    "level": "A1",
+    "de": "lernen",
+    "vi": "học",
+    "article": ""
+  },
+  {
+    "id": "a1-wohnen",
+    "level": "A1",
+    "de": "wohnen",
+    "vi": "sống, cư trú",
+    "article": ""
+  },
+  {
+    "id": "a1-zug",
+    "level": "A1",
+    "de": "Zug",
+    "vi": "tàu hỏa",
+    "article": "der"
+  },
+  {
+    "id": "a1-reise",
+    "level": "A1",
+    "de": "Reise",
+    "vi": "chuyến đi",
+    "article": "die"
+  },
+  {
+    "id": "a1-antworten",
+    "level": "A1",
+    "de": "antworten",
+    "vi": "trả lời",
+    "article": ""
+  },
+  {
+    "id": "a1-plan",
+    "level": "A1",
+    "de": "Plan",
+    "vi": "kế hoạch",
+    "article": "der"
+  },
+  {
+    "id": "a1-klasse",
+    "level": "A1",
+    "de": "Klasse",
+    "vi": "lớp học",
+    "article": "die"
+  },
+  {
+    "id": "a1-bahnhof",
+    "level": "A1",
+    "de": "Bahnhof",
+    "vi": "nhà ga",
+    "article": "der"
+  },
+  {
+    "id": "a1-termin",
+    "level": "A1",
+    "de": "Termin",
+    "vi": "lịch hẹn",
+    "article": "der"
+  },
+  {
+    "id": "a1-ankunft",
+    "level": "A1",
+    "de": "Ankunft",
+    "vi": "sự đến nơi",
+    "article": "die"
+  },
+  {
+    "id": "a1-abfahrt",
+    "level": "A1",
+    "de": "Abfahrt",
+    "vi": "sự khởi hành",
+    "article": "die"
+  },
+  {
+    "id": "a2-bestaetigen",
+    "level": "A2",
+    "de": "bestätigen",
+    "vi": "xác nhận",
+    "article": ""
+  },
+  {
+    "id": "a2-nachricht",
+    "level": "A2",
+    "de": "Nachricht",
+    "vi": "tin nhắn",
+    "article": "die"
+  },
+  {
+    "id": "a2-vereinbaren",
+    "level": "A2",
+    "de": "vereinbaren",
+    "vi": "thỏa thuận",
+    "article": ""
+  },
+  {
+    "id": "a2-verschieben",
+    "level": "A2",
+    "de": "verschieben",
+    "vi": "dời lịch",
+    "article": ""
+  },
+  {
+    "id": "a2-buchen",
+    "level": "A2",
+    "de": "buchen",
+    "vi": "đặt trước",
+    "article": ""
+  },
+  {
+    "id": "a2-werkstatt",
+    "level": "A2",
+    "de": "Werkstatt",
+    "vi": "xưởng sửa chữa",
+    "article": "die"
+  }
+]

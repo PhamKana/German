@@ -1,0 +1,383 @@
+{
+  "version": 1,
+  "id": "M01",
+  "title": "Ngày đầu đến lớp",
+  "content_status": "authored",
+  "goals": [
+    {
+      "id": "G01",
+      "vi": "Nghe và nhận ra tên cùng nơi người nói đến."
+    },
+    {
+      "id": "G02",
+      "vi": "Đọc thẻ giới thiệu để tìm đúng dữ kiện."
+    },
+    {
+      "id": "G03",
+      "vi": "Viết hai câu giới thiệu tên và xuất xứ."
+    },
+    {
+      "id": "G04",
+      "vi": "Nói lời chào, tên và xuất xứ dễ hiểu."
+    },
+    {
+      "id": "G05",
+      "vi": "Trả lời và hỏi lại tên đúng cách xưng hô."
+    }
+  ],
+  "audio": [
+    {
+      "id": "AU1",
+      "speaker": "Nina",
+      "script_de": "Guten Tag! Ich heiße Nina. Ich komme aus Berlin.",
+      "status": "needs_production",
+      "locale": "de-DE",
+      "direction_vi": "Giọng tự nhiên, rõ, hơi chậm; nghỉ ngắn giữa câu. Duyệt phát âm tên riêng và nghe thử trên điện thoại.",
+      "transcript_vi": "Chỉ hiện theo yêu cầu sau khi nộp câu trả lời; nếu chọn đọc thay nghe trước khi nộp, lưu là luyện đọc có hỗ trợ."
+    },
+    {
+      "id": "AUA",
+      "speaker": "Lena",
+      "script_de": "Hallo! Mein Name ist Lena. Ich komme aus Bremen.",
+      "status": "needs_production",
+      "locale": "de-DE",
+      "direction_vi": "Giọng tự nhiên, rõ, hơi chậm; nghỉ ngắn giữa câu. Duyệt phát âm tên riêng và nghe thử trên điện thoại.",
+      "transcript_vi": "Chỉ hiện theo yêu cầu sau khi nộp câu trả lời; nếu chọn đọc thay nghe trước khi nộp, lưu là luyện đọc có hỗ trợ."
+    },
+    {
+      "id": "AUB",
+      "speaker": "Ben",
+      "script_de": "Hallo! Mein Name ist Ben. Ich komme aus Bonn.",
+      "status": "needs_production",
+      "locale": "de-DE",
+      "direction_vi": "Giọng tự nhiên, rõ, hơi chậm; nghỉ ngắn giữa câu. Duyệt phát âm tên riêng và nghe thử trên điện thoại.",
+      "transcript_vi": "Chỉ hiện theo yêu cầu sau khi nộp câu trả lời; nếu chọn đọc thay nghe trước khi nộp, lưu là luyện đọc có hỗ trợ."
+    }
+  ],
+  "lessons": [
+    {
+      "id": "L1",
+      "title": "Chào và nghe tên",
+      "minutes": 10,
+      "guide_vi": "Đọc cặp câu, nhẩm nghĩa, sau đó úp phần chữ và nghe người mới giới thiệu.",
+      "examples": [
+        [
+          "Guten Tag! Ich heiße Lan.",
+          "Xin chào! Tôi tên Lan."
+        ],
+        [
+          "Ich komme aus Vietnam.",
+          "Tôi đến từ Việt Nam."
+        ],
+        [
+          "heiße",
+          "ei phát âm gần như một âm đôi /aɪ̯/."
+        ]
+      ],
+      "activities": [
+        {
+          "id": "T01",
+          "goal": "G01",
+          "type": "listen_choice",
+          "instruction_vi": "Nghe và chọn tên người nói.",
+          "audio": "AU1",
+          "de": "",
+          "options": [
+            "Nina",
+            "Berlin"
+          ],
+          "accepted": [
+            "Nina"
+          ],
+          "feedback_vi": "Sau Ich heiße là tên; Berlin đứng sau aus và chỉ nơi đến từ."
+        },
+        {
+          "id": "T02",
+          "goal": "G03",
+          "type": "fill",
+          "instruction_vi": "Điền một từ để nói tên theo mẫu Ich heiße Lan.",
+          "de": "Ich ___ Lan.",
+          "options": [],
+          "accepted": [
+            "heiße",
+            "heisse"
+          ],
+          "feedback_vi": "heiße là dạng dùng với ich. Khi không gõ được ß, bài này chấp nhận ss."
+        },
+        {
+          "id": "T03",
+          "goal": "G04",
+          "type": "speak_self",
+          "instruction_vi": "Chào và nói tên, xuất xứ của bạn hoặc nhân vật tự chọn.",
+          "model_de": "Hallo! Ich bin Mai. Ich komme aus Vietnam.",
+          "criteria_vi": [
+            "Có lời chào phù hợp.",
+            "Tên và xuất xứ nghe rõ khi nói liền lượt."
+          ],
+          "feedback_vi": "Nói thành hai cụm ngắn, dừng nhẹ sau tên."
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "title": "Đọc thẻ và viết lời giới thiệu",
+      "minutes": 10,
+      "guide_vi": "Đọc tên trường trước, tìm giá trị kế bên rồi chuyển hai thông tin thành câu.",
+      "examples": [
+        [
+          "Name: Linh | Herkunft: Vietnam",
+          "Tên: Linh | Xuất xứ: Việt Nam"
+        ],
+        [
+          "Mein Name ist Linh. Ich komme aus Vietnam.",
+          "Tên tôi là Linh. Tôi đến từ Việt Nam."
+        ]
+      ],
+      "activities": [
+        {
+          "id": "T04",
+          "goal": "G02",
+          "type": "choice",
+          "instruction_vi": "Thẻ ghi người này đến từ đâu?",
+          "de": "Name: Tom | Herkunft: Bonn",
+          "options": [
+            "Tom",
+            "Bonn"
+          ],
+          "accepted": [
+            "Bonn"
+          ],
+          "feedback_vi": "Herkunft chỉ xuất xứ. Bonn là địa danh."
+        },
+        {
+          "id": "T05",
+          "goal": "G03",
+          "type": "write_self",
+          "instruction_vi": "Viết lời giới thiệu cho người tên Bao, đến từ Huế.",
+          "model_de": "Ich heiße Bao. Ich komme aus Huế.",
+          "criteria_vi": [
+            "Có câu cho biết tên.",
+            "Có câu cho biết xuất xứ, thông tin phù hợp với vai đã chọn."
+          ],
+          "feedback_vi": "Có thể dùng Ich bin Bao hoặc Mein Name ist Bao."
+        },
+        {
+          "id": "T06",
+          "goal": "G04",
+          "type": "speak_self",
+          "instruction_vi": "Cất thẻ. Chào và giới thiệu lại bằng vai Bao.",
+          "model_de": "Guten Tag! Ich heiße Bao. Ich komme aus Huế.",
+          "criteria_vi": [
+            "Có lời chào phù hợp.",
+            "Tên và xuất xứ nghe rõ khi nói liền lượt."
+          ],
+          "feedback_vi": "Nếu quên cụm chỉ xuất xứ, xem lại Ich komme aus rồi thử lại cả lượt."
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "title": "Hỏi lại và làm quen",
+      "minutes": 20,
+      "guide_vi": "Luyện hai vai trong 10 phút. Trong 10 phút tiếp theo, làm một bộ nhiệm vụ cuối.",
+      "examples": [
+        [
+          "Wie heißen Sie? – Ich heiße Hoa. Und Sie?",
+          "Dùng với nhân viên trong tình huống trang trọng."
+        ],
+        [
+          "Wie heißt du? – Ich bin Ben. Und du?",
+          "Dùng với bạn học khi hai người dùng du."
+        ],
+        [
+          "Wie bitte?",
+          "Dùng để nhờ nhắc lại khi chưa nghe rõ."
+        ]
+      ],
+      "activities": [
+        {
+          "id": "T07",
+          "goal": "G05",
+          "type": "choice",
+          "instruction_vi": "Chọn câu hỏi tên khi nhân viên chào bạn bằng Sie.",
+          "de": "Guten Tag! Sind Sie neu hier?",
+          "options": [
+            "Wie heißen Sie?",
+            "Wie heißt du?"
+          ],
+          "accepted": [
+            "Wie heißen Sie?"
+          ],
+          "feedback_vi": "Giữ cách xưng hô Sie của cuộc trao đổi."
+        },
+        {
+          "id": "T08",
+          "goal": "G05",
+          "type": "dialogue_self",
+          "instruction_vi": "Bạn học dùng du. Nói tên, rồi hỏi lại.",
+          "partner_de": "Hallo! Wie heißt du?",
+          "model_de": "Ich bin Hoa. Und du?",
+          "criteria_vi": [
+            "Đáp lại bằng tên.",
+            "Hỏi tên người đối diện với đại từ và dạng động từ phù hợp."
+          ],
+          "feedback_vi": "Und du? là cách hỏi lại tự nhiên sau khi trả lời."
+        }
+      ],
+      "assessment_sets": [
+        {
+          "id": "A",
+          "activities": [
+            {
+              "id": "T09",
+              "goal": "G01",
+              "type": "listen_fields",
+              "instruction_vi": "Nghe rồi nhập tên và nơi người nói đến.",
+              "audio": "AUA",
+              "fields": [
+                {
+                  "label": "Tên",
+                  "accepted": [
+                    "Lena"
+                  ]
+                },
+                {
+                  "label": "Nơi đến từ",
+                  "accepted": [
+                    "Bremen"
+                  ]
+                }
+              ],
+              "feedback_vi": "Tên là Lena. Cụm aus Bremen cho biết xuất xứ."
+            },
+            {
+              "id": "T10",
+              "goal": "G02",
+              "type": "fill",
+              "instruction_vi": "Đọc thẻ và nhập tên người trên thẻ.",
+              "de": "Herkunft: Berlin | Name: Ali",
+              "options": [],
+              "accepted": [
+                "Ali"
+              ],
+              "feedback_vi": "Trường Name ghi Ali."
+            },
+            {
+              "id": "T11",
+              "goal": "G03",
+              "type": "write_self",
+              "instruction_vi": "Viết hai câu cho thẻ đăng ký của An, đến từ Hanoi.",
+              "model_de": "Mein Name ist An. Ich komme aus Hanoi.",
+              "criteria_vi": [
+                "Có câu cho biết tên.",
+                "Có câu cho biết xuất xứ, thông tin phù hợp với vai đã chọn."
+              ],
+              "feedback_vi": "Kiểm tra người nhận có thể điền lại cả hai ô từ lời giới thiệu của bạn."
+            },
+            {
+              "id": "T12",
+              "goal": "G04",
+              "type": "speak_self",
+              "instruction_vi": "Trong vai của mình, chào lớp, nói tên và nơi bạn đến. Có thể dùng tên giả.",
+              "model_de": "Hallo! Ich bin Kim. Ich komme aus Hanoi.",
+              "criteria_vi": [
+                "Có lời chào phù hợp.",
+                "Tên và xuất xứ nghe rõ khi nói liền lượt."
+              ],
+              "feedback_vi": "Nghe lại hoặc nhờ bạn nhắc lại hai thông tin để kiểm tra độ rõ."
+            },
+            {
+              "id": "T13",
+              "goal": "G05",
+              "type": "dialogue_self",
+              "instruction_vi": "Gặp nhân viên dùng Sie. Đọc lời mở đầu, đáp bằng tên rồi hỏi lại tên người đó.",
+              "partner_de": "Guten Tag! Wie heißen Sie?",
+              "model_de": "Ich heiße Mai. Und wie heißen Sie?",
+              "criteria_vi": [
+                "Đáp lại bằng tên.",
+                "Hỏi tên người đối diện với đại từ và dạng động từ phù hợp."
+              ],
+              "feedback_vi": "Dùng Sie với heißen. Cách hỏi ngắn Und Sie? cũng phù hợp."
+            }
+          ]
+        },
+        {
+          "id": "B",
+          "activities": [
+            {
+              "id": "T14",
+              "goal": "G01",
+              "type": "listen_fields",
+              "instruction_vi": "Nghe rồi nhập tên và nơi người nói đến.",
+              "audio": "AUB",
+              "fields": [
+                {
+                  "label": "Tên",
+                  "accepted": [
+                    "Ben"
+                  ]
+                },
+                {
+                  "label": "Nơi đến từ",
+                  "accepted": [
+                    "Bonn"
+                  ]
+                }
+              ],
+              "feedback_vi": "Tên là Ben. Cụm aus Bonn cho biết xuất xứ."
+            },
+            {
+              "id": "T15",
+              "goal": "G02",
+              "type": "fill",
+              "instruction_vi": "Đọc thẻ và nhập tên người trên thẻ.",
+              "de": "Herkunft: Hamburg | Name: Mira",
+              "options": [],
+              "accepted": [
+                "Mira"
+              ],
+              "feedback_vi": "Trường Name ghi Mira."
+            },
+            {
+              "id": "T16",
+              "goal": "G03",
+              "type": "write_self",
+              "instruction_vi": "Viết hai câu cho thẻ đăng ký của Kim, đến từ Berlin.",
+              "model_de": "Mein Name ist Kim. Ich komme aus Berlin.",
+              "criteria_vi": [
+                "Có câu cho biết tên.",
+                "Có câu cho biết xuất xứ, thông tin phù hợp với vai đã chọn."
+              ],
+              "feedback_vi": "Kiểm tra người nhận có thể điền lại cả hai ô từ lời giới thiệu của bạn."
+            },
+            {
+              "id": "T17",
+              "goal": "G04",
+              "type": "speak_self",
+              "instruction_vi": "Trong vai của mình, chào lớp, nói tên và nơi bạn đến. Có thể dùng tên giả.",
+              "model_de": "Hallo! Ich bin Kim. Ich komme aus Hanoi.",
+              "criteria_vi": [
+                "Có lời chào phù hợp.",
+                "Tên và xuất xứ nghe rõ khi nói liền lượt."
+              ],
+              "feedback_vi": "Nghe lại hoặc nhờ bạn nhắc lại hai thông tin để kiểm tra độ rõ."
+            },
+            {
+              "id": "T18",
+              "goal": "G05",
+              "type": "dialogue_self",
+              "instruction_vi": "Gặp bạn học đã đồng ý dùng du. Đọc lời mở đầu, đáp bằng tên rồi hỏi lại.",
+              "partner_de": "Hallo! Wie heißt du?",
+              "model_de": "Ich heiße Mai. Und wie heißt du?",
+              "criteria_vi": [
+                "Đáp lại bằng tên.",
+                "Hỏi tên người đối diện với đại từ và dạng động từ phù hợp."
+              ],
+              "feedback_vi": "Dùng du với heißt. Cách hỏi ngắn Und du? cũng phù hợp."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

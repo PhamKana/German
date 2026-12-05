@@ -1,0 +1,27 @@
+[
+  {
+    "skill": "Nghe",
+    "a1": "Tôi có thể nghe lời hẹn chậm, rõ và ghi đúng ngày, giờ sau tối đa hai lượt nghe.",
+    "a2": "Tôi có thể nghe lời nhắn đổi kế hoạch, lấy đúng giờ mới, địa điểm và việc cần làm."
+  },
+  {
+    "skill": "Đọc",
+    "a1": "Tôi có thể tìm đúng nơi và giờ mở cửa trên một thông báo ngắn.",
+    "a2": "Tôi có thể đọc hai phương án đi lại và chọn phương án đáp ứng cả giờ đến lẫn ngân sách."
+  },
+  {
+    "skill": "Nói",
+    "a1": "Tôi có thể giới thiệu tên, nơi ở và một hoạt động thường ngày đủ rõ để người nghe ghi lại cả ba ý.",
+    "a2": "Tôi có thể kể một việc đã xảy ra bằng ít nhất ba ý, thể hiện được trình tự và kết quả."
+  },
+  {
+    "skill": "Tương tác",
+    "a1": "Tôi có thể hỏi, trả lời, rồi xác nhận một cuộc hẹn bằng ngày và giờ, có thể nhờ nhắc lại.",
+    "a2": "Tôi có thể phản hồi một đề xuất, nêu phương án khác khi có trở ngại và chốt thời gian, địa điểm với đối tác."
+  },
+  {
+    "skill": "Viết",
+    "a1": "Tôi có thể viết lời nhắn gồm lời chào, ngày và giờ hẹn để người nhận biết lúc nào cần đến.",
+    "a2": "Tôi có thể nhắn cho đối tác để giải thích một thay đổi, đề nghị cách xử lý và yêu cầu xác nhận."
+  }
+]
